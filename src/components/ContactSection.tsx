@@ -199,7 +199,7 @@ export default function ContactSection() {
                 </a>
 
                 <a
-                  href="https://www.facebook.com/CapsyServices"
+                  href="https://www.facebook.com/profile.php?id=61595173442324"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Capsy Services Facebook"
