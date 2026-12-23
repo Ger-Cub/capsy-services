@@ -1666,7 +1666,7 @@ export default function BookingModal({
                     ) : (
                       <>
                         <LucideIcon name="Check" className="h-4 w-4" />
-                        <span>Confirmer le RDV</span>
+                        <span>Envoyer ma demande</span>
                       </>
                     )}
                   </button>
